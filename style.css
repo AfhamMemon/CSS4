@@ -1,0 +1,31 @@
+body {
+  background-image: url('car.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  height: 100vh;
+  margin: 0;
+}
+h1 {
+color: white;
+font-size: 100px;
+text-align: center;
+
+}
+
+h3 {
+color: white;
+font-size: 75px;
+text-align: center;
+
+
+}
+
+h4 {
+color: white;
+font-size: 25px;
+text-align: center;
+
+
+}
